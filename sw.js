@@ -1,7 +1,7 @@
 // Da Buurma Circle Check — service worker
 // Caches the app shell so the app opens with no signal.
 // Bump the version any time you change index.html so phones pick up the update.
-const CACHE = "cc-v1";
+const CACHE = "cc-v2";
 const SHELL = [
   "./",
   "./index.html",

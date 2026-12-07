@@ -1,7 +1,7 @@
 // Da Buurma Circle Check — service worker
 // Caches the app shell so the app opens with no signal.
 // Bump the version any time you change index.html so phones pick up the update.
-const CACHE = "cc-v2";
+const CACHE = "cc-v3";
 const SHELL = [
   "./",
   "./index.html",
@@ -9,7 +9,7 @@ const SHELL = [
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/apple-touch-icon.png",
-  "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js",
+  "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js",
 ];
 
 self.addEventListener("install", (e) => {
